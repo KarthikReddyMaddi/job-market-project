@@ -1,0 +1,9 @@
+# Ignore large datasets
+data/*.csv
+
+# Python
+venv/
+__pycache__/
+
+# OS
+.DS_Store
